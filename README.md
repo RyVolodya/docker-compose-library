@@ -15,28 +15,20 @@ The repository will be gradually expanded with new configurations.
 | Service | Description | Configuration |
 |---|---|---|
 | Pi-hole | Network-wide DNS filtering and ad blocking | [📄 View Compose](network/pihole/compose.yml) |
-| WG-Easy | WireGuard VPN server with Web GUI | [📄 View Compose](network/wg-easy/compose.yml) |
 
 ### 📊 Monitoring
 
 | Service | Description | Configuration |
 |---|---|---|
 | Zabbix | Infrastructure and network monitoring | [📄 View Compose](monitoring/zabbix/compose.yml) |
-| Uptime Kuma | Service and uptime monitoring | [📄 View Compose](monitoring/uptime-kuma/compose.yml) |
 
 ### 🛠️ Management
 
 | Service | Description | Configuration |
 |---|---|---|
 | Portainer | Docker container management | [📄 View Compose](management/portainer/compose.yml) |
-| Apache Guacamole | Web-based remote access gateway | [📄 View Compose](management/guacamole/compose.yml) |
 
 ### 🗄️ Databases
-
-| Service | Description | Configuration |
-|---|---|---|
-| PostgreSQL | PostgreSQL database server | [📄 View Compose](databases/postgres/compose.yml) |
-| MariaDB | MariaDB database server | [📄 View Compose](databases/mariadb/compose.yml) |
 
 ---
 
