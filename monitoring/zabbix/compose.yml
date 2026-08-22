@@ -1,0 +1,23 @@
+services:
+  zabbix-agent2:
+    image: zabbix/zabbix-agent2:ubuntu-latest
+    container_name: zabbix-agent2
+    restart: unless-stopped
+
+    environment:
+      ZBX_HOSTNAME: "your-server-hostname"
+      ZBX_SERVER_HOST: "your-ip-server"
+      ZBX_SERVER_ACTIVE: "your-ip-server"
+
+    ports:
+      - "10050:10050"
+
+    volumes:
+      - /:/hostfs:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+
+    group_add:
+      - "988"
+
+    privileged: true
+
