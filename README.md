@@ -20,7 +20,8 @@ The repository will be gradually expanded with new configurations.
 
 | Service | Description | Configuration |
 |---|---|---|
-| Zabbix | Infrastructure and network monitoring | [📄 View Compose](monitoring/zabbix/compose.yml) |
+| Zabbix Docker Agent| Infrastructure and network monitoring | [📄 View Compose](monitoring/zabbix/compose.yml) |
+| Zabbix 8.0| Infrastructure and network monitoring | [📄 View Compose](monitoring/zabbix 8.0/docker-compose.yml) |
 
 ### 🛠️ Management
 
